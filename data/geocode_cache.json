@@ -1,0 +1,257 @@
+{
+  "Via delle Carine, 1": {
+    "lat": 41.8930326,
+    "lon": 12.4908171,
+    "display_name": "Liceo scientifico Camillo Cavour, 1, Via delle Carine, Monti, Municipio Roma I, Roma, Roma Capitale, Lazio, 00184, Italia"
+  },
+  "Via Sandro Sandri, 99": {
+    "lat": 41.9041102,
+    "lon": 12.549614,
+    "display_name": "Via Sandro Sandri, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00159, Italia"
+  },
+  "Piazza Francesco Zambeccari, 19": {
+    "lat": 41.875793,
+    "lon": 12.5497421,
+    "display_name": "Liceo classico e linguistico Immanuel Kant, 19, Piazza Francesco Zambeccari, Vigne Alessandrine, Torpignattara, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+  },
+  "Via Rocca di Papa, 113": {
+    "lat": 41.8678192,
+    "lon": 12.5340426,
+    "display_name": "Istituto Tecnico Leopoldo Pirelli, 113, Via Rocca di Papa, Torpignattara, Municipio Roma VII, Roma, Roma Capitale, Lazio, 00179, Italia"
+  },
+  "Via Assisi, 44": {
+    "lat": 41.8790281,
+    "lon": 12.5259744,
+    "display_name": "Istituto d'istruzione superiore Leopoldo Pirelli, 44, Via Assisi, Municipio Roma VII, Roma, Roma Capitale, Lazio, 00181, Italia"
+  },
+  "Via Achille Tedeschi, 75": {
+    "lat": 41.912194,
+    "lon": 12.5345978,
+    "display_name": "Via Achille Tedeschi, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00157, Italia"
+  },
+  "Via Bertarelli, 140": {
+    "lat": 41.9061499,
+    "lon": 12.5367902,
+    "display_name": "Via Luigi Vittorio Bertarelli, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00159, Italia"
+  },
+  "Via Achille Tedeschi, 85": {
+    "lat": 41.9129012,
+    "lon": 12.5360614,
+    "display_name": "Via Achille Tedeschi, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00157, Italia"
+  },
+  "Via Balabanoff, 60": {
+    "lat": 41.9173499,
+    "lon": 12.5733255,
+    "display_name": "Via Angelica Balabanoff, Colli Aniene, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00156, Italia"
+  },
+  "Via Filippo Fiorentini, 48": {
+    "lat": 41.9091738,
+    "lon": 12.5547729,
+    "display_name": "Istituto Comprensivo Anna Celli, 48, Via Filippo Fiorentini, Casal Bruciato, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00159, Italia"
+  },
+  "Via Verdinois, 54": {
+    "lat": 41.9048295,
+    "lon": 12.5597376,
+    "display_name": "Via Federigo Verdinois, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Piazza Federico Sacco, 11": {
+    "lat": 41.9165947,
+    "lon": 12.5599263,
+    "display_name": "Piazza Federico Sacco, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00158, Italia"
+  },
+  "Via Pomona, 9": {
+    "lat": 41.9167043,
+    "lon": 12.5547353,
+    "display_name": "I.C. Giorgio Perlasca - Via Pomona, 9, Via Pomona, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00158, Italia"
+  },
+  "Via Ramiro Fabiani, 45": {
+    "lat": 41.9232856,
+    "lon": 12.553294,
+    "display_name": "Via Ramiro Fabiani, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00158, Italia"
+  },
+  "Piazza Tommaso de Cristoforis, 8": {
+    "lat": 41.9007381,
+    "lon": 12.5349423,
+    "display_name": "Piazza Tommaso De Cristoforis, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00159, Italia"
+  },
+  "Via Sebastiano Satta, 84": {
+    "lat": 41.904134,
+    "lon": 12.5510177,
+    "display_name": "Via Sebastiano Satta, Casal Bruciato, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00159, Italia"
+  },
+  "Via Casal Bertone, 91": {
+    "lat": 41.8975127,
+    "lon": 12.5339462,
+    "display_name": "Via di Casal Bertone, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00159, Italia"
+  },
+  "Via Cipriano Facchinetti, 42": {
+    "lat": 41.9073814,
+    "lon": 12.5479648,
+    "display_name": "Via Cipriano Facchinetti, Casal Bruciato, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00157, Italia"
+  },
+  "Via Anagni, 48": {
+    "lat": 41.8898998,
+    "lon": 12.5563673,
+    "display_name": "48, Via Anagni, Tor De' Schiavi, Centocelle, Prenestino-Labicano, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Via Fiuggi, 18": {
+    "lat": 41.8893966,
+    "lon": 12.5602332,
+    "display_name": "18, Via Fiuggi, Tor De' Schiavi, Centocelle, Prenestino-Labicano, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Via Anagni, 46": {
+    "lat": 41.8899009,
+    "lon": 12.55632,
+    "display_name": "46, Via Anagni, Tor De' Schiavi, Centocelle, Prenestino-Labicano, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Via Conte di Carmagnola, 27": {
+    "lat": 41.889962,
+    "lon": 12.533911,
+    "display_name": "Scuola Giulio Cesare, 27, Via Conte di Carmagnola, Pigneto, Municipio Roma V, Roma, Roma Capitale, Lazio, 00176, Italia"
+  },
+  "Via Luchino dal Verme, 109": {
+    "lat": 41.8887696,
+    "lon": 12.5393491,
+    "display_name": "109, Via Luchino Dal Verme, Pigneto, Municipio Roma V, Roma, Roma Capitale, Lazio, 00176, Italia"
+  },
+  "Piazza dei Mirti, 31": {
+    "lat": 41.8803483,
+    "lon": 12.5671555,
+    "display_name": "Scuola primaria Renzo Pezzani, 31, Piazza dei Mirti, Prenestino-Centocelle, Municipio Roma V, Roma, Roma Capitale, Lazio, 00172, Italia"
+  },
+  "Via dei Glicini, 60": {
+    "lat": 41.8789493,
+    "lon": 12.5646811,
+    "display_name": "Scuola primaria Fausto Cecconi, 60, Via dei Glicini, Prenestino-Centocelle, Municipio Roma V, Roma, Roma Capitale, Lazio, 00172, Italia"
+  },
+  "Via Carpineto, 11": {
+    "lat": 41.8763406,
+    "lon": 12.5593734,
+    "display_name": "Scuola secondaria Guglielmo Massaia, 11, Via Carpineto, Prenestino-Centocelle, Municipio Roma V, Roma, Roma Capitale, Lazio, 00172, Italia"
+  },
+  "Via Sestio Menas, 125": {
+    "lat": 41.8677374,
+    "lon": 12.5503636,
+    "display_name": "125, Via Sestio Menas, Quadraro Vecchio, Quadraro, Municipio Roma V, Roma, Roma Capitale, Lazio, 00175, Italia"
+  },
+  "Via Manfroni, 7": {
+    "lat": 41.8736242,
+    "lon": 12.545914,
+    "display_name": "7, Via Camillo Manfroni, Vigne Alessandrine, Torpignattara, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+  },
+  "Via Beccadelli, 179": {
+    "lat": 41.8733745,
+    "lon": 12.5466327,
+    "display_name": "Via Antonio Beccadelli, Vigne Alessandrine, Torpignattara, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+  },
+  "Via Laparelli, 60": {
+    "lat": 41.8802669,
+    "lon": 12.5391888,
+    "display_name": "60, Via Francesco Laparelli, Villa Certosa, Torpignattara, Municipio Roma V, Roma, Roma Capitale, Lazio, 00176, Italia"
+  },
+  "Via Sestio Menas, 57": {
+    "lat": 41.8664231,
+    "lon": 12.5520197,
+    "display_name": "Via Sestio Menas, Quadraro Vecchio, Quadraro, Municipio Roma VII, Roma, Roma Capitale, Lazio, 00175, Italia"
+  },
+  "Largo Cocconi, 10": {
+    "lat": 41.8924684,
+    "lon": 12.5639155,
+    "display_name": "Istituto comprensivo statale \"Largo Cocconi\", 10, Largo Girolamo Cocconi, Prenestino-Centocelle, Municipio Roma V, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Via Michele Tenore, 15": {
+    "lat": 41.8930684,
+    "lon": 12.5647993,
+    "display_name": "15, Via Michele Tenore, Prenestino-Centocelle, Municipio Roma V, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Via Giovanni Gussone, 5": {
+    "lat": 41.8921781,
+    "lon": 12.5630806,
+    "display_name": "Via Giovanni Gussone, Prenestino-Centocelle, Municipio Roma V, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Via del Pigneto, 301": {
+    "lat": 41.886433,
+    "lon": 12.5369498,
+    "display_name": "Scuola primaria Edmondo De Amicis, 301, Via del Pigneto, Marranella, Pigneto, Municipio Roma V, Roma, Roma Capitale, Lazio, 00176, Italia"
+  },
+  "Via del Pigneto, 104": {
+    "lat": 41.8876916,
+    "lon": 12.5291528,
+    "display_name": "Scuola primaria Enrico Toti, 104, Via del Pigneto, Pigneto, Municipio Roma V, Roma, Roma Capitale, Lazio, 00176, Italia"
+  },
+  "Via De Magistris, 19": {
+    "lat": 41.8874002,
+    "lon": 12.5291584,
+    "display_name": "Via Luigi Filippo De Magistris, Pigneto, Municipio Roma V, Roma, Roma Capitale, Lazio, 00176, Italia"
+  },
+  "Via Tor de' Schiavi, 150": {
+    "lat": 41.8819106,
+    "lon": 12.5637348,
+    "display_name": "150, Via Tor de' Schiavi, Prenestino-Centocelle, Municipio Roma V, Roma, Roma Capitale, Lazio, 00172, Italia"
+  },
+  "Via Tor de' Schiavi, 112": {
+    "lat": 41.8926905,
+    "lon": 12.5596995,
+    "display_name": "Via Tor de' Schiavi, Tor De' Schiavi, Centocelle, Prenestino-Labicano, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Via Anagni, 1": {
+    "lat": 41.8902064,
+    "lon": 12.5539405,
+    "display_name": "1, Via Anagni, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+  },
+  "Via Guattari, 55": {
+    "lat": 41.8805625,
+    "lon": 12.5580016,
+    "display_name": "Scuola dell'infanzia Guattari, 55, Via Mario Ugo Guattari, Casilino 23, Municipio Roma V, Roma, Roma Capitale, Lazio, 00172, Italia"
+  },
+  "Via Ferraironi, 38": {
+    "lat": 41.8792948,
+    "lon": 12.5581344,
+    "display_name": "Scuola primaria Iqbal Masih, 38, Via Francesco Ferraironi, Casilino 23, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+  },
+  "Via Guattari, 45": {
+    "lat": 41.8808296,
+    "lon": 12.5591529,
+    "display_name": "Scuola secondaria di primo grado Rosa Parks, 45, Via Mario Ugo Guattari, Casilino 23, Municipio Roma V, Roma, Roma Capitale, Lazio, 00172, Italia"
+  },
+  "Viale della Venezia Giulia, 50": {
+    "lat": 41.8969491,
+    "lon": 12.5607966,
+    "display_name": "Viale della Venezia Giulia, Centocelle, Collatino, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Viale Partenope, 55": {
+    "lat": 41.8921059,
+    "lon": 12.5520249,
+    "display_name": "Scuola primaria Giovanni XXIII, 55, Viale Partenope, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+  },
+  "Via Dignano d'Istria, 105": {
+    "lat": 41.8948873,
+    "lon": 12.5508133,
+    "display_name": "Via Dignano d'Istria, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+  },
+  "Via San Romano, 56": {
+    "lat": 41.9053614,
+    "lon": 12.5374089,
+    "display_name": "56, Via di San Romano, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00159, Italia"
+  },
+  "Via Cesare Massini, 44": {
+    "lat": 41.9085982,
+    "lon": 12.5715004,
+    "display_name": "Via Cesare Massini, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00171, Italia"
+  },
+  "Viale della Venezia Giulia, 72": {
+    "lat": 41.8959905,
+    "lon": 12.5503575,
+    "display_name": "Viale della Venezia Giulia, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+  },
+  "Via di Centocelle, 236": {
+    "lat": 41.8698338,
+    "lon": 12.549688,
+    "display_name": "Asilo Il Sole, 236, Via di Centocelle, Cinecittà, Municipio Roma V, Roma, Roma Capitale, Lazio, 00176, Italia"
+  },
+  "Viale della Venezia Giulia, 65": {
+    "lat": 41.8969491,
+    "lon": 12.5607966,
+    "display_name": "Viale della Venezia Giulia, Centocelle, Collatino, Roma, Roma Capitale, Lazio, 00171, Italia"
+  }
+}
